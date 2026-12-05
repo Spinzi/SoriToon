@@ -2,7 +2,7 @@
 
 header {
     position: relative;
-    z-index: 20;
+    z-index: 1000;
     width: 100%;
     background-color: var(--secondary);
     padding: 0px var(--space-9);
@@ -193,7 +193,7 @@ a{
         padding: var(--space-2) var(--space-5);
     }
 
-    header h1 { font-size: 2.2rem; }
+    header h1 { font-size: clamp(2.15rem, 9vw, 2.6rem); line-height: 1; }
 
     .pc_header{
         display: none;
@@ -222,7 +222,19 @@ a{
         width: 100%;
         display: flex;
         flex-direction: row;
+        align-items: center;
     }
+
+    .mb_header .top_section > button {
+        display: grid;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        place-items: center;
+        padding: 0;
+    }
+
+    .mb_header .top_section .hamburger { width: 44px; height: 44px; }
 
     .mb_header .hamburger_section {
         width: 100%;
@@ -294,5 +306,12 @@ a{
     }
 
     .header-controls { width: 100%; }
-    .header-settings-toggle { width: 40px; height: 40px; }
+    .mb_header .hamburger_section ul li.header-controls {
+        justify-content: flex-end;
+        min-height: 56px;
+        padding: var(--space-2) 0;
+        border-bottom: 0;
+    }
+    .header-settings-toggle { width: 44px; height: 44px; }
+    .settings-menu { z-index: 1100; top: calc(100% + 6px); min-width: 210px; }
 }
