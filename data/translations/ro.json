@@ -1,11 +1,18 @@
 {
-    "cum_comand": "Cum comand?",
+    "cum_comand": "Cum comand",
     "galerie": "Galerie",
-    "cine_sunt": "Cine sunt?",
+    "cine_sunt": "Cine sunt",
     "contact": "Contact",
     "cont_utilizator": "Cont utilizator",
     "cos_de_cumparaturi": "Cos de cumparaturi",
     "cumpara":"Cumpără",
+    "language_switch_en": "EN",
+    "language_switch_ro": "RO",
+    "theme_switch_dark": "Mod întunecat",
+    "theme_switch_light": "Mod luminos",
+    "aria_settings": "Setări",
+    "aria_switch_language": "Schimbă limba",
+    "aria_switch_theme": "Schimbă tema",
 
     "section_1_h":"Tablouri <br><span class=\"heading_colored\">personalizate</span>",
     "section_1_p":"Tânără creatoare de artă, transform fotografiile tale preferate în tablouri personalizate, realizate cu grijă și pasiune. Fiecare lucrare este creată pentru a păstra vie emoția momentelor speciale.",
@@ -28,7 +35,7 @@
 
     "s_3_h":"Cum comand?",
     "alege_produsul_h": "Alege produsul",
-    "alege_produsul_p": "Alege <b>tipul de tablou</b> și <b>dimensiunea</b> dorită, apoi plasează comanda. Dacă preferi, mă poți contacta direct prin <b>metodele de contact</b>, fără să folosești formularul de pe site.",
+    "alege_produsul_p": "Alege <b>tipul de tablou</b> și <b>dimensiunea</b> dorită, apoi contactează-mă pentru a discuta comanda. Dacă preferi, mă poți contacta direct prin <b>metodele de contact</b>, fără să folosești formularul de pe site. <b>Comenzile online nu sunt încă disponibile.</b>",
     "discutam_detaliile_h": "Discutăm detaliile",
     "discutam_detaliile_p": "Îmi trimiți <b>fotografiile</b>, iar împreună stabilim toate detaliile importante, precum <b>fundalul, culorile, textul</b> sau orice alte preferințe.",
     "crearea_artei_h": "Crearea artei",
@@ -53,6 +60,62 @@
 
     "comingSoon_h": "În curând",
     "comingSoon_p": "Această funcție este încă în dezvoltare. Va fi disponibilă într-o versiune viitoare.",
+    "workInProgress_h": "Comenzile online sunt în lucru",
+    "workInProgress_p": "Momentan nu se pot plasa comenzi prin site, iar coșul de cumpărături nu este disponibil. Pentru întrebări despre tablouri, consultă datele de contact.",
+    "workInProgress_contact": "Vezi datele de contact",
+
+    "contact_h": "Contact",
+    "contact_intro": "Pentru întrebări sau detalii despre lucrări, mă poți găsi aici:",
+    "contact_instagram": "Instagram",
+    "contact_instagram_placeholder": "@tablouri_.personalizate0",
+    "contact_action_instagram": "Deschide Instagram",
+    "contact_whatsapp": "WhatsApp",
+    "contact_whatsapp_placeholder": "+40 771 767 236",
+    "contact_action_whatsapp": "Trimite mesaj",
+    "contact_email": "Email",
+    "contact_email_placeholder": "sorinaabalt@gmail.com",
+    "contact_action_email": "Trimite email",
+
+    "footer_tagline": "Tablouri personalizate, create cu grijă.",
+    "footer_quick_links": "Link-uri rapide",
+    "footer_home": "Acasă",
+    "footer_reviews": "Recenzii",
+    "footer_policies": "Informații",
+    "footer_terms": "Termeni și condiții",
+    "footer_privacy": "Politica de confidențialitate",
+    "footer_cookies": "Cookie-uri",
+    "footer_copyright": "© {year} SoriToon. Toate drepturile rezervate.",
+    "footer_owner_label": "Proprietar",
+    "footer_owner_name": "Baltaretu Sorina Ramona",
+    "footer_developer_prefix": "Website realizat de",
+
+    "contact_page_h": "Hai să vorbim",
+    "contact_page_intro": "Ai întrebări despre un tablou personalizat? Alege una dintre metodele de contact de mai jos și trimite-mi un mesaj.",
+    "contact_page_note": "Trimite-mi un mesaj oricând, iar eu îți voi răspunde cât de repede pot.",
+
+    "ordering_page_h": "Cum funcționează comenzile",
+    "ordering_page_intro": "Fiecare lucrare este personalizată. Pașii de mai jos descriu procesul de lucru; momentan, comenzile online și coșul de cumpărături nu sunt disponibile.",
+    "ordering_page_notice": "Pentru a discuta o comandă, contactează-mă folosind datele de contact. Site-ul nu procesează momentan comenzi sau plăți.",
+    "ordering_page_cta": "Comenzi online: în lucru",
+    "ordering_page_contact_cta": "Contactează-mă",
+
+    "gallery_page_h": "Galeria lucrărilor",
+    "gallery_page_intro": "Explorează lucrările realizate până acum. Selectează o imagine pentru a o vedea mărită.",
+    "gallery_art_label": "Lucrare",
+
+    "about_page_h": "Despre mine",
+    "about_page_intro": "Sunt Sorina, o tânără creatoare de tablouri personalizate.",
+    "about_story_h": "Cum a început",
+    "about_story_p": "Am început să creez tablouri cartoon și personalizate ca hobby, pentru a păstra momente speciale într-un mod creativ. Îmi plac Stitch și lucrurile drăguțe, iar prin lucrările mele îmi doresc să aduc zâmbete celor care le primesc.",
+    "about_work_h": "Lucrările mele",
+    "about_work_p": "Am realizat deja peste 40 de tablouri și continui să învăț și să creez. Fiecare lucrare pornește de la fotografiile și preferințele persoanei care o comandă.",
+
+    "reviews_page_h": "Păreri de la clienți",
+    "reviews_page_intro": "Aici vor apărea recenzii reale, publicate cu acordul clienților.",
+
+    "s_6_h": "Recenzii",
+    "review_placeholder": "[Adaugă aici o recenzie reală de la un client, cu acordul acestuia.]",
+    "review_author_placeholder": "[Numele clientului]",
 
     "s_7_h": "Întrebări frecvente",
 
@@ -63,7 +126,7 @@
     "q_a_1_d": "Fotografiile trebuie să evidențieze cât mai bine subiectul și să fie cât mai clare posibil.",
 
     "q_a_2_t": "Ce dimensiuni sunt disponibile?",
-    "q_a_2_d": "Sunt disponibile următoarele dimensiuni: [ ]",
+    "q_a_2_d": "Dimensiunile se discută la stabilirea detaliilor lucrării.",
 
     "q_a_3_t": "Cum se plătește?",
     "q_a_3_d": "Plata se face exclusiv prin transfer bancar.",

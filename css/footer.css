@@ -1,0 +1,23 @@
+@import url("colours_pallete.css");
+
+.site-footer { padding: var(--space-7) var(--page-gutter) var(--space-4); color: var(--text); background: var(--bg-gradient-2); border-top: 3px solid color-mix(in srgb, var(--accent) 50%, transparent); }
+.footer-main { display: grid; grid-template-columns: 1.15fr .85fr 1.3fr; gap: clamp(28px, 6vw, 80px); max-width: var(--content-width); margin: 0 auto; }
+.footer-brand, .footer-links, .footer-policies { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+.footer-logo { color: var(--primary); font: 2rem "Bebas Neue", sans-serif; letter-spacing: .02em; text-decoration: none; }
+.footer-brand p, .footer-policies details p { margin: 0; color: var(--text); font-size: .95rem; line-height: 1.65; }
+.footer-links h3, .footer-policies h3 { margin: 0 0 var(--space-2); color: var(--accent); font: 700 1.4rem "Dancing Script", cursive; }
+.footer-links a, .footer-policies summary, .footer-policies > a { color: var(--text); font-size: .95rem; text-decoration: none; cursor: pointer; transition: color var(--ease), transform var(--ease); }
+.footer-links a:hover, .footer-policies summary:hover, .footer-policies > a:hover { color: var(--primary); transform: translateX(2px); }
+.footer-links a[href="?page=reviews"] { display: none; }
+.footer-policies details { width: 100%; padding: var(--space-2) 0; border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); }
+.footer-policies summary { color: var(--primary); font-weight: 600; }
+.footer-policies details p { padding: var(--space-2) 0; }
+.footer-bottom { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: var(--space-3) var(--space-5); max-width: var(--content-width); margin: var(--space-6) auto 0; padding-top: var(--space-4); border-top: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); color: var(--text); font-size: .85rem; }
+.footer-credit { display: grid; align-content: start; justify-items: start; gap: 8px; }
+.footer-credit > strong { color: var(--text); font-weight: 700; }
+.footer-credit-icons { display: flex; align-items: center; gap: 8px; }
+.footer-credit-icons a { display: grid; width: 24px; height: 24px; place-items: center; transition: transform var(--ease), opacity var(--ease); }
+.footer-credit-icons a:hover { transform: translateY(-2px); opacity: .72; }
+.footer-credit-icons img { display: block; width: 20px; height: 20px; }
+.footer-credit-icons svg { display: block; width: 20px; height: 20px; fill: none; stroke: #fe488b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 700px) { .site-footer { padding: var(--space-6) var(--space-4) var(--space-4); } .footer-main { grid-template-columns: 1fr; gap: var(--space-5); } .footer-bottom { grid-template-columns: 1fr; gap: var(--space-5); margin-top: var(--space-5); } }

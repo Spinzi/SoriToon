@@ -9,7 +9,7 @@ function get_paintings_list(){
         txt += 
         `
         <div class="swiper-slide">
-            <img src = "data/images/paintings/${i}.jpeg">
+            <img src="data/images/paintings/${i}.jpeg" alt="Exemplu de tablou personalizat ${i}" loading="${i === 1 ? "eager" : "lazy"}" decoding="async"${i === 1 ? ' fetchpriority="high"' : ""}>
         </div>
         `;
     }
@@ -25,7 +25,7 @@ export async function renderSection1(){
 
     console.log("Starting section 1...");
 
-    loadCSS("css/sections/section_1.css");
+    await loadCSS("css/sections/section_1.css");
 
     const app = document.getElementById("app");
 
@@ -65,8 +65,8 @@ export async function renderSection1(){
         <h3 data-translate="section_1_h"></h3>
         <p data-translate="section_1_p"></p>
         <div class="s_1_buttons">
-            <button data-translate="cumpara"></button>
-            <button data-translate="contact"></button>
+            <button class="online-order-button" data-translate="cumpara" data-action="goto-?page=comanda"></button>
+            <button data-translate="contact" data-action="goto-?page=contact"></button>
         
         </div>
         <div class="tags">

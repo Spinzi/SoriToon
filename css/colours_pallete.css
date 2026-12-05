@@ -1,67 +1,67 @@
 :root[data-theme="light"] {
-  --text: rgb(11, 0, 20);
-  --background: rgb(253, 250, 255);
+  --text: #24132f;
+  --background: #fffaff;
   --primary: rgb(157, 22, 254);
   --secondary: rgb(254, 124, 217);
   --accent: rgb(254, 72, 139);
 
   --bg-gradient-1: linear-gradient(
       135deg,
-      #ffffff,
-      #ecd7ff
+      #ffffff 0%,
+      #f2e7fb 100%
   );
 
   --bg-gradient-2: linear-gradient(
       135deg,
-      #f6ebff,
-      #ffd9ef
+      #f4eaff 0%,
+      #ffe8f4 100%
   );
 
   --bg-gradient-3: linear-gradient(
       135deg,
-      #fff0f8,
-      #f0d8ff
+      #fff1f8 0%,
+      #efe2ff 100%
   );
 
-  --bg-m-gradient-1: linear-gradient(135deg, #f2e4ff, #cfa1ff);
-  --bg-m-gradient-2: linear-gradient(135deg, #ffe2f2, #ff9fd0);
-  --bg-m-gradient-3: linear-gradient(135deg, #f8ddff, #b985ff);
+  --bg-m-gradient-1: linear-gradient(135deg, #f0e2ff 0%, #d7b6ff 100%);
+  --bg-m-gradient-2: linear-gradient(135deg, #ffe6f3 0%, #ffb5d8 100%);
+  --bg-m-gradient-3: linear-gradient(135deg, #f8e4ff 0%, #cba7ff 100%);
 
-  --bg-d-gradient-1: linear-gradient(135deg, #d8b8ff, #9d4cff);
-  --bg-d-gradient-2: linear-gradient(135deg, #ffc0e3, #ff5fae);
-  --bg-d-gradient-3: linear-gradient(135deg, #f0b8ff, #8f4dff);
+  --bg-d-gradient-1: linear-gradient(135deg, #d8b8ff 0%, #a965f2 100%);
+  --bg-d-gradient-2: linear-gradient(135deg, #ffc0e3 0%, #ed5eaa 100%);
+  --bg-d-gradient-3: linear-gradient(135deg, #edb8ff 0%, #9256e8 100%);
 
 }
 :root[data-theme="dark"] {
-  --text: rgb(246, 235, 255);
-  --background: rgb(3, 0, 5);
-  --primary: rgb(137, 1, 233);
-  --secondary: rgb(131, 1, 94);
-  --accent: rgb(183, 1, 68);
+  --text: #f7efff;
+  --background: #120d18;
+  --primary: #d3a6ff;
+  --secondary: #f4a8d1;
+  --accent: #ff83b5;
 
   --bg-gradient-1: linear-gradient(
       135deg,
-      #12061b,
-      #280c3d
+      #191220 0%,
+      #21162b 100%
   );
 
   --bg-gradient-2: linear-gradient(
       135deg,
-      #1b0826,
-      #3a1030
+      #201522 0%,
+      #2b1a2b 100%
   );
 
   --bg-gradient-3: linear-gradient(
       135deg,
-      #140818,
-      #35104f
+      #19131f 0%,
+      #271b35 100%
   );
 
-  --bg-m-gradient-1: linear-gradient(135deg, #2a1242, #6830d8);
-  --bg-m-gradient-2: linear-gradient(135deg, #39132d, #ad2c7a);
-  --bg-m-gradient-3: linear-gradient(135deg, #251540, #5b33c8);
+  --bg-m-gradient-1: linear-gradient(135deg, #2c2038 0%, #3b2a50 100%);
+  --bg-m-gradient-2: linear-gradient(135deg, #382231 0%, #4b2b42 100%);
+  --bg-m-gradient-3: linear-gradient(135deg, #292038 0%, #3b2a50 100%);
 
-  --bg-d-gradient-1: linear-gradient(135deg, #44206d, #8d3dff);
-  --bg-d-gradient-2: linear-gradient(135deg, #5a1d48, #e33b98);
-  --bg-d-gradient-3: linear-gradient(135deg, #38206c, #7040ff);
+  --bg-d-gradient-1: linear-gradient(135deg, #49325f 0%, #62427b 100%);
+  --bg-d-gradient-2: linear-gradient(135deg, #593047 0%, #75405f 100%);
+  --bg-d-gradient-3: linear-gradient(135deg, #403052 0%, #594072 100%);
 }

@@ -1,5 +1,4 @@
 import { loadCSS } from "./loadCSS.js";
-import mediumZoom from "https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/+esm";
 /**
  * Opens a dynamic modal.
  *
@@ -147,12 +146,17 @@ export async function openModal(data){
     
     modal.innerHTML = html;
 
-    mediumZoom(".zoomable", {
-        background: "rgba(0,0,0,0.8)",
-        margin: 24
-    });
-
     const overlay = document.getElementById("modal_overlay");
     overlay.classList.toggle("active");
+
+    try {
+        const { default: mediumZoom } = await import("https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/+esm");
+        mediumZoom(".zoomable", {
+            background: "rgba(0,0,0,0.8)",
+            margin: 24
+        });
+    } catch (error) {
+        console.warn("Image zoom is unavailable; the image modal remains usable.", error);
+    }
 
 }

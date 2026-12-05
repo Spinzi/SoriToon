@@ -11,8 +11,9 @@ export async function renderComingSoon(){
     section.classList = "coming-soon";
     
     section.innerHTML = `
-        <h3 data-translate="comingSoon_h"></h3>
-        <p data-translate="comingSoon_p"></p>
+        <h3 data-translate="workInProgress_h"></h3>
+        <p data-translate="workInProgress_p"></p>
+        <a class="coming-soon-contact" href="?page=contact" data-translate="workInProgress_contact"></a>
     `;
 
     app.appendChild(section);

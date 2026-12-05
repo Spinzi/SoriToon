@@ -1,0 +1,31 @@
+@import url("../colours_pallete.css");
+.contact-section { padding: clamp(42px, 6vw, 72px) var(--page-gutter); background: var(--bg-m-gradient-2); }
+.contact-section h3 { max-width: var(--content-width); margin: 0 auto var(--space-2); color: var(--primary); font-size: clamp(1.9rem, 3vw, 2.5rem); }
+.contact-section > p { max-width: var(--content-width); margin: 0 auto var(--space-5); color: var(--text); font-size: 1.05rem; }
+.contact-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); max-width: var(--content-width); margin: 0 auto; }
+.contact-option { padding: var(--space-4) var(--space-5); border: 2px solid color-mix(in srgb, var(--primary) 35%, transparent); border-radius: var(--space-4); background: var(--bg-gradient-1); box-shadow: 0 5px 16px rgba(100, 25, 130, .10); overflow-wrap: anywhere; }
+.contact-option h4 { margin: 0 0 var(--space-2); color: var(--accent); font-size: 1.2rem; font-weight: 700; letter-spacing: 0; }
+.contact-option p { margin: 0; color: var(--text); font-size: .98rem; line-height: 1.6; }
+.contact-option .contact-link {
+    display: flex;
+    min-height: 58px;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid color-mix(in srgb, var(--primary) 55%, transparent);
+    border-radius: 12px;
+    color: var(--primary);
+    background: var(--bg-gradient-1);
+    box-shadow: 0 3px 10px rgba(80, 20, 120, .09);
+    font: 600 .95rem/1.35 "Roboto", sans-serif;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: transform var(--ease), box-shadow var(--ease), background var(--ease);
+}
+.contact-option .contact-link::after { content: "↗"; flex: 0 0 auto; font-size: 1.15rem; }
+.contact-option .contact-link:hover { transform: translateY(-2px); background: var(--bg-m-gradient-1); box-shadow: 0 7px 18px rgba(80, 20, 120, .16); }
+.contact-option .contact-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.contact-action { color: var(--text); font-size: .78rem; font-weight: 500; text-align: right; }
+@media (max-width: 700px) { .contact-section { padding: var(--space-6) var(--space-4); } .contact-options { grid-template-columns: 1fr; } .contact-option { padding: var(--space-4); } }

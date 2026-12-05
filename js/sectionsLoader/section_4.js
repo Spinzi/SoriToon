@@ -10,6 +10,7 @@ export async function renderSection4(){
     const section = document.createElement("div");
 
     section.classList = "section_4";
+    section.id = "gallery";
 
     const title = document.createElement("h3");
     title.dataset.translate = "s_4_h";

@@ -5,7 +5,7 @@ export async function renderSection2(){
 
     console.log("Starting to load Section 2");
 
-    loadCSS("css/sections/section_2.css");
+    await loadCSS("css/sections/section_2.css");
     
     const app = document.getElementById("app");
 
@@ -30,13 +30,15 @@ export async function renderSection2(){
     }
     const cardJSON = await cardResp.json();
 
-    for(const key in cardJSON){
-        const el = cardJSON[key];
+    const categoryIcons = await Promise.all(cardJSON.map((category) => loadSVG(category.svg)));
+
+    for(let index = 0; index < cardJSON.length; index++){
+        const el = cardJSON[index];
         
         const card = document.createElement("div");
         
         card.innerHTML = `
-            ${(await loadSVG(el["svg"])).outerHTML}
+            ${categoryIcons[index].outerHTML}
             <p data-translate="${el["translation"]}"></p>
         `;
 

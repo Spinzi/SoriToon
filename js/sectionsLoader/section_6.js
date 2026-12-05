@@ -6,10 +6,18 @@ export async function renderSection6(){
         
     await loadCSS("css/sections/section_6.css");
 
-    const app = document.getElementById("app");
-    const section = document.createElement("div");
+    const section = document.createElement("section");
+    section.className = "section_6";
+    section.id = "reviews";
+    section.innerHTML = `
+        <h3 data-translate="s_6_h"></h3>
+        <article class="review-placeholder">
+            <p data-translate="review_placeholder"></p>
+            <span data-translate="review_author_placeholder"></span>
+        </article>
+    `;
 
-    app.appendChild(section);
+    return section;
 
     console.log("Finished section 6.");
 }

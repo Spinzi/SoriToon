@@ -1,0 +1,24 @@
+SORITOON — COOKIE AND LOCAL STORAGE NOTICE / INFORMAȚII DESPRE COOKIE-URI ȘI STOCAREA LOCALĂ
+Last updated / Ultima actualizare: 5 December 2026
+
+ROMÂNĂ
+
+Cookie-uri
+În versiunea actuală, codul SoriToon nu citește și nu setează cookie-uri proprii. Site-ul nu folosește cookie-uri de analiză sau publicitate.
+
+Stocare locală
+Site-ul folosește stocarea locală a browserului pentru două preferințe: „lang” (limba aleasă) și „theme” (tema luminoasă/întunecată). Aceste valori rămân în browser până când sunt șterse de utilizator sau de setările browserului. Ștergerea lor resetează preferințele la valorile implicite.
+
+Servicii externe
+Resursele externe și platformele accesate prin linkuri pot avea propriile tehnologii de stocare, guvernate de politicile lor. SoriToon nu controlează aceste servicii.
+
+ENGLISH
+
+Cookies
+In its current version, SoriToon’s code does not read or set its own cookies. The website does not use analytics or advertising cookies.
+
+Local storage
+The website uses browser local storage for two preferences: “lang” (selected language) and “theme” (light/dark theme). These values remain in the browser until removed by the user or browser settings. Removing them resets the preferences to their defaults.
+
+External services
+External resources and platforms opened through links may use their own storage technologies under their own policies. SoriToon does not control those services.

@@ -41,7 +41,7 @@
 }
 
 .section_4 .swiper-slide:hover{
-    transform: translateY(-8px);
+    transform: translateY(-4px);
 }
 
 .section_4 .swiper-slide img{
@@ -137,7 +137,7 @@
 
 .section_4 > button:hover{
     font-weight: bold;
-    transform: scale(1.1) rotate(5deg);
+    transform: translateY(-2px);
 }
 
 /* Phone */

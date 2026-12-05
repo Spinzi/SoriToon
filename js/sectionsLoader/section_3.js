@@ -8,6 +8,7 @@ export async function renderSection3(){
 
     const section = document.createElement("div");
     section.classList = "section_3";
+    section.id = "ordering";
 
     const app = document.getElementById("app");
 
